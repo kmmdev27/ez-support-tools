@@ -25,7 +25,7 @@ At the start it asks whether an EZ technician is connected. Answer **Y** during 
 
 Each run gets a random reference such as `EZ-7KQ4M2`. It is shown on screen, included in the file name (`EZ-Logs-EZ-7KQ4M2.zip`) and written inside the summary files. Nothing about the PC, its hardware or the person goes into it. The letters avoid 0/O and 1/I/L so it can be read over the phone.
 
-- **Tech in a session:** put the reference in the ticket, or pass the ticket number instead, for example `-Reference MM12345`.
+- **Tech in a session:** put the reference in the ticket, or pass the ticket number instead, for example `-Reference` followed by the ticket number.
 - **Customer alone:** they put the reference in the email subject.
 
 ## Where the file goes, and cleanup
